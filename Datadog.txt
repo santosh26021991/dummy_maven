@@ -1,0 +1,26 @@
+Datadog is SaaS and cloud based
+
+monitoring infra, analytics provide, alerting(pager duty, slag), it is bit high-price
+
+it will accept only business mail id, not personal mail id's, free trial is - 14 days
+
+----------
+
+maven, gradle -- for java based applications to build
+
+nexus , jfrog -- artifactory tools
+
+static code analysis -- sonar cube
+
+tomcat -- web or app server
+
+CI/CD -- Jenkins tool
+
+configuration mgmt tool --- Ansible, cheff,puppet
+
+continer tool -- Docker, racket
+
+container orchestration tool - kubernetes, open shift(bit cost)
+
+logging, monitoring -- ELK, EFK, Grafana,prometheus, (Dynatrace, Datadog) -- these 2 are paid.
+
